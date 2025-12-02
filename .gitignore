@@ -1,0 +1,25 @@
+# Data files (too large for GitHub)
+data/raw/*.csv
+data/processed/*.csv
+data/raw/*.xlsx
+data/processed/*.xlsx
+
+# Python cache
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+env/
+
+# Power BI
+*.pbix
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
